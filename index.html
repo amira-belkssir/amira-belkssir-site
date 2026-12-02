@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -6,31 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071725">
 
-<title>Amira Belkssir | Conseillère Fiscale à Tunis</title>
-<meta name="description" content="Découvrez Amira Belkssir, conseillère fiscale à Tunis. Expertise en droit fiscal, investissement, contentieux fiscal et accompagnement des entreprises.">
+<title>Amira Belkssir | Conseillère Fiscale en Tunisie</title>
+<meta name="description" content="Amira Belkssir, conseillère fiscale en Tunisie : droit fiscal, optimisation fiscale, contentieux fiscal, investissement et accompagnement des entreprises. Contactez-nous pour un rendez-vous.">
 <meta name="robots" content="index, follow">
-
 <link rel="canonical" href="https://amira-belkssir.github.io/amira-belkssir-site/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Amira Belkssir | Conseillère Fiscale à Tunis">
-<meta property="og:description" content="Expertise fiscale, conseil et accompagnement à Tunis. Découvrez les services d'Amira Belkssir.">
+<meta property="og:title" content="Amira Belkssir | Conseillère Fiscale en Tunisie">
+<meta property="og:description" content="Conseil fiscal, droit de l'investissement, contentieux fiscal et accompagnement des entreprises en Tunisie.">
 <meta property="og:url" content="https://amira-belkssir.github.io/amira-belkssir-site/">
-<meta property="og:locale" content="fr_FR">
+<meta property="og:locale" content="fr_TN">
 <meta property="og:site_name" content="Amira Belkssir">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Amira Belkssir | Conseillère Fiscale en Tunisie">
+<meta name="twitter:description" content="Expertise fiscale, investissement et accompagnement des entreprises en Tunisie.">
+<meta name="author" content="Amira Belkssir">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Amira Belkssir - Conseillère Fiscale",
+  "url": "https://amira-belkssir.github.io/amira-belkssir-site/",
+  "description": "Conseil fiscal, droit fiscal, contentieux fiscal, droit de l'investissement et accompagnement des entreprises en Tunisie.",
+  "telephone": "+21650073838",
+  "email": "mirabelkssir@gmail.com",
+  "knowsAbout": [
+    "Droit fiscal",
+    "Optimisation fiscale",
+    "Contentieux fiscal",
+    "Droit de l'investissement",
+    "Création d'entreprise"
+  ]
+}
+</script>
 
 <style>
 :root{
---navy:#071725;
---navy2:#0b2030;
---card:#102a3d;
---gold:#e5b45d;
---gold2:#bd8d43;
---white:#f7f4ed;
---muted:#d7dce0;
---line:rgba(229,180,93,.55)
+--navy:#071725;--navy2:#0b2030;--card:#102a3d;
+--gold:#e5b45d;--gold2:#bd8d43;--white:#f7f4ed;
+--muted:#d7dce0;--line:rgba(229,180,93,.55)
 }
-
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Arial,Helvetica,sans-serif;background:var(--navy);color:var(--white);line-height:1.6}
@@ -88,6 +103,16 @@ a{color:inherit;text-decoration:none}
 .service-description{display:block;font:14px Georgia,serif;color:#e7e7e7;line-height:1.4}
 .service-arrow{color:var(--gold);font-size:15px;opacity:0}
 
+/* SEO INTRODUCTION */
+.seo-introduction{padding:55px 0;background:linear-gradient(145deg,#0b2030,#071725);border-top:1px solid rgba(229,180,93,.35);border-bottom:1px solid rgba(229,180,93,.35)}
+.seo-introduction .container{max-width:1000px}
+.seo-introduction h2{color:var(--gold);font:clamp(23px,3vw,34px) Georgia,serif;margin-bottom:20px;text-align:center}
+.seo-introduction h3{color:var(--gold);font:23px Georgia,serif;margin:25px 0 12px}
+.seo-introduction p,.seo-introduction li{color:var(--muted);font:16px/1.9 Arial,sans-serif;margin-bottom:13px}
+.seo-introduction ul{padding-left:25px}
+.seo-introduction a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.seo-introduction a:hover{color:#fff}
+
 /* ASSISTANT SECTION */
 .assistant-section{background:linear-gradient(180deg,#071725,#081b2a);border-bottom:1px solid var(--line);padding:25px 0 30px}
 .assistant-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;min-height:270px}
@@ -118,287 +143,48 @@ a{color:inherit;text-decoration:none}
 .appointment-footer{margin-top:20px;color:#9faeb9;font-size:12px}
 
 /* CHAT WINDOW */
-.amira-chat{
-display:none;
-position:fixed;
-right:20px;
-bottom:20px;
-z-index:1100;
-width:min(380px,calc(100vw - 24px));
-height:min(620px,calc(100dvh - 40px));
-min-height:0;
-max-height:calc(100dvh - 40px);
-background:#f7f4ed;
-color:#142b3b;
-border:2px solid var(--gold);
-border-radius:17px;
-overflow:hidden;
-box-shadow:0 12px 35px #0009;
-flex-direction:column;
-}
-
-.amira-chat.open{
-display:flex;
-animation:chatAppear .25s ease-out
-}
-
-@keyframes chatAppear{
-from{opacity:0;transform:translateY(10px)}
-to{opacity:1;transform:translateY(0)}
-}
-
-/* HEADER */
-.amira-chat-header{
-flex:0 0 auto;
-background:#071725;
-color:#fff;
-padding:11px 12px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:8px;
-border-bottom:2px solid var(--gold);
-min-height:65px;
-}
-
-.amira-chat-title{
-display:flex;
-flex-direction:column;
-min-width:0;
-flex:1;
-}
-
-.amira-chat-title strong{
-font:bold 17px Georgia,serif;
-color:var(--gold);
-}
-
-.amira-chat-title span{
-font-size:12px;
-color:#e5e0d5;
-}
-
-.amira-online{
-display:inline-block;
-width:8px;
-height:8px;
-background:#63c58a;
-border-radius:50%;
-margin-right:5px;
-}
-
-.amira-header-buttons{
-display:flex;
-align-items:center;
-gap:7px;
-flex-shrink:0;
-}
-
-.amira-voice-toggle,
-.amira-close{
-width:36px;
-height:36px;
-border-radius:9px;
-background:#ffffff0b;
-border:1px solid #e5b45d65;
-color:white;
-font-size:19px;
-cursor:pointer;
-display:grid;
-place-items:center;
-transition:.2s;
-}
-
-.amira-voice-toggle:hover,
-.amira-close:hover{
-background:#ffffff20;
-border-color:var(--gold);
-}
-
-.amira-voice-toggle.muted{
-color:#aaa;
-background:#ffffff05;
-}
-
-/* LANGUAGES */
-.amira-language{
-flex:0 0 auto;
-display:flex;
-gap:8px;
-padding:9px;
-background:#eee8dc;
-border-bottom:1px solid #d9c7a8;
-}
-
-.amira-language button{
-flex:1;
-padding:9px 5px;
-border:1px solid #bd8d43;
-border-radius:9px;
-background:#fff;
-color:#142b3b;
-cursor:pointer;
-font-size:13px;
-font-weight:bold;
-}
-
-.amira-language button.selected{
-background:#15364a;
-color:#fff;
-border-color:#e5b45d;
-}
-
-/* CHAT BODY */
-.amira-chat-body{
-flex:1 1 0;
-min-height:0;
-overflow-y:auto;
-overflow-x:hidden;
-overscroll-behavior:contain;
--webkit-overflow-scrolling:touch;
-padding:12px;
-display:flex;
-flex-direction:column;
-gap:10px;
-background:#f7f4ed;
-scrollbar-width:thin;
-scrollbar-color:#bd8d43 #eee8dc;
-}
-
+.amira-chat{display:none;position:fixed;right:20px;bottom:20px;z-index:1100;width:min(380px,calc(100vw - 24px));height:min(620px,calc(100dvh - 40px));min-height:0;max-height:calc(100dvh - 40px);background:#f7f4ed;color:#142b3b;border:2px solid var(--gold);border-radius:17px;overflow:hidden;box-shadow:0 12px 35px #0009;flex-direction:column}
+.amira-chat.open{display:flex;animation:chatAppear .25s ease-out}
+@keyframes chatAppear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.amira-chat-header{flex:0 0 auto;background:#071725;color:#fff;padding:11px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:2px solid var(--gold);min-height:65px}
+.amira-chat-title{display:flex;flex-direction:column;min-width:0;flex:1}
+.amira-chat-title strong{font:bold 17px Georgia,serif;color:var(--gold)}
+.amira-chat-title span{font-size:12px;color:#e5e0d5}
+.amira-online{display:inline-block;width:8px;height:8px;background:#63c58a;border-radius:50%;margin-right:5px}
+.amira-header-buttons{display:flex;align-items:center;gap:7px;flex-shrink:0}
+.amira-voice-toggle,.amira-close{width:36px;height:36px;border-radius:9px;background:#ffffff0b;border:1px solid #e5b45d65;color:white;font-size:19px;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.amira-voice-toggle:hover,.amira-close:hover{background:#ffffff20;border-color:var(--gold)}
+.amira-voice-toggle.muted{color:#aaa;background:#ffffff05}
+.amira-language{flex:0 0 auto;display:flex;gap:8px;padding:9px;background:#eee8dc;border-bottom:1px solid #d9c7a8}
+.amira-language button{flex:1;padding:9px 5px;border:1px solid #bd8d43;border-radius:9px;background:#fff;color:#142b3b;cursor:pointer;font-size:13px;font-weight:bold}
+.amira-language button.selected{background:#15364a;color:#fff;border-color:#e5b45d}
+.amira-chat-body{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:12px;display:flex;flex-direction:column;gap:10px;background:#f7f4ed;scrollbar-width:thin;scrollbar-color:#bd8d43 #eee8dc}
 .amira-chat-body::-webkit-scrollbar{width:6px}
 .amira-chat-body::-webkit-scrollbar-thumb{background:#bd8d43;border-radius:10px}
-
-/* MESSAGES */
-.amira-messages{
-display:flex;
-flex-direction:column;
-gap:10px;
-width:100%;
-flex-shrink:0;
-}
-
-.amira-bubble{
-background:#fff;
-border:1px solid #d9c7a8;
-border-radius:12px 12px 12px 3px;
-padding:11px;
-font-size:13px;
-line-height:1.6;
-max-width:95%;
-align-self:flex-start;
-color:#263b4b;
-white-space:pre-line;
-overflow-wrap:anywhere;
-flex-shrink:0;
-}
-
-.amira-user-bubble{
-background:#15364a;
-color:#fff;
-border-radius:12px 12px 3px 12px;
-padding:11px;
-font-size:13px;
-line-height:1.6;
-max-width:90%;
-align-self:flex-end;
-white-space:pre-line;
-overflow-wrap:anywhere;
-flex-shrink:0;
-}
-
-/* CHOICES */
-.amira-choices{
-display:flex;
-flex-direction:column;
-gap:8px;
-padding:4px 0;
-width:100%;
-flex-shrink:0;
-}
-
-.amira-choice{
-width:100%;
-background:#fff;
-border:1px solid #bd8d43;
-border-radius:10px;
-padding:10px 12px;
-color:#142b3b;
-font-size:13px;
-text-align:left;
-cursor:pointer;
-flex-shrink:0;
-}
-
+.amira-messages{display:flex;flex-direction:column;gap:10px;width:100%;flex-shrink:0}
+.amira-bubble{background:#fff;border:1px solid #d9c7a8;border-radius:12px 12px 12px 3px;padding:11px;font-size:13px;line-height:1.6;max-width:95%;align-self:flex-start;color:#263b4b;white-space:pre-line;overflow-wrap:anywhere;flex-shrink:0}
+.amira-user-bubble{background:#15364a;color:#fff;border-radius:12px 12px 3px 12px;padding:11px;font-size:13px;line-height:1.6;max-width:90%;align-self:flex-end;white-space:pre-line;overflow-wrap:anywhere;flex-shrink:0}
+.amira-choices{display:flex;flex-direction:column;gap:8px;padding:4px 0;width:100%;flex-shrink:0}
+.amira-choice{width:100%;background:#fff;border:1px solid #bd8d43;border-radius:10px;padding:10px 12px;color:#142b3b;font-size:13px;text-align:left;cursor:pointer;flex-shrink:0}
 .amira-choice span{display:block}
 .amira-choice .ar{direction:rtl;text-align:right;color:#6b5a42;margin-top:4px}
 .amira-choice:hover{background:#eee5d5}
-
-.amira-note{
-font-size:12px;
-color:#6d6d6d;
-text-align:center;
-padding:4px 5px 7px;
-flex-shrink:0;
-}
-
-/* INPUT */
-.amira-input-area{
-flex:0 0 auto;
-display:flex;
-align-items:center;
-gap:7px;
-padding:9px;
-background:#e9e2d5;
-border-top:1px solid #d4c3a7;
-min-height:60px;
-}
-
-.amira-input{
-flex:1;
-min-width:0;
-border:1px solid #c6b28f;
-border-radius:22px;
-background:#fff;
-padding:11px 13px;
-font-size:14px;
-outline:none;
-color:#142b3b;
-}
-
+.amira-note{font-size:12px;color:#6d6d6d;text-align:center;padding:4px 5px 7px;flex-shrink:0}
+.amira-input-area{flex:0 0 auto;display:flex;align-items:center;gap:7px;padding:9px;background:#e9e2d5;border-top:1px solid #d4c3a7;min-height:60px}
+.amira-input{flex:1;min-width:0;border:1px solid #c6b28f;border-radius:22px;background:#fff;padding:11px 13px;font-size:14px;outline:none;color:#142b3b}
 .amira-input:focus{border-color:#bd8d43}
-
-.amira-action{
-width:39px;
-height:39px;
-flex:0 0 39px;
-border-radius:50%;
-border:1px solid var(--gold2);
-background:#fff;
-color:#15364a;
-font-size:18px;
-cursor:pointer;
-display:grid;
-place-items:center;
-}
-
+.amira-action{width:39px;height:39px;flex:0 0 39px;border-radius:50%;border:1px solid var(--gold2);background:#fff;color:#15364a;font-size:18px;cursor:pointer;display:grid;place-items:center}
 .amira-action.send{background:#15364a;color:#fff}
 .amira-action.listening{background:#b32626;color:white;animation:pulse 1s infinite}
-
-@keyframes pulse{
-50%{box-shadow:0 0 0 5px #b326262e}
-}
+@keyframes pulse{50%{box-shadow:0 0 0 5px #b326262e}}
 
 /* TABLET */
 @media(max-width:1050px){
-.nav-wrap{gap:14px}
-.brand-name{font-size:19px}
+.nav-wrap{gap:14px}.brand-name{font-size:19px}
 .brand-mark{width:56px;height:56px;flex-basis:56px}
-.nav-links{gap:10px;font-size:13px}
-.nav-cta{padding:9px 11px;font-size:12px}
-.hero{min-height:500px}
-.hero-copy{padding-inline:32px}
-.hero-actions{width:160px;right:12px}
-.quick-link{font-size:14px;min-height:75px}
+.nav-links{gap:10px;font-size:13px}.nav-cta{padding:9px 11px;font-size:12px}
+.hero{min-height:500px}.hero-copy{padding-inline:32px}
+.hero-actions{width:160px;right:12px}.quick-link{font-size:14px;min-height:75px}
 }
 
 /* MOBILE */
@@ -411,40 +197,14 @@ place-items:center;
 .brand-sub{font-size:7px;letter-spacing:1px;margin-top:2px}
 .menu-toggle{display:block;font-size:18px;padding:4px 8px}
 .nav-cta{display:none}
-
-.nav-links{
-display:none;
-position:absolute;
-left:0;
-right:0;
-top:62px;
-background:#061522;
-border-bottom:1px solid var(--line);
-padding:12px 18px;
-flex-direction:column;
-align-items:stretch;
-gap:4px;
-font-size:14px
-}
+.nav-links{display:none;position:absolute;left:0;right:0;top:62px;background:#061522;border-bottom:1px solid var(--line);padding:12px 18px;flex-direction:column;align-items:stretch;gap:4px;font-size:14px}
 .nav-links.open{display:flex}
 .nav-links a{padding:8px 10px}
 .nav-links a.active{background:transparent;color:var(--gold)}
-
 .hero{min-height:340px;height:340px;position:relative;overflow:hidden}
 .hero-photo{position:absolute;inset:0;width:100%;height:100%}
 .hero-photo>img{object-position:center 38%}
-
-.hero-copy{
-left:0;
-top:0;
-height:100%;
-width:53%;
-padding:12px 7px 14px;
-justify-content:center;
-min-width:0;
-background:#07172547;
-backdrop-filter:blur(1px)
-}
+.hero-copy{left:0;top:0;height:100%;width:53%;padding:12px 7px 14px;justify-content:center;min-width:0;background:#07172547;backdrop-filter:blur(1px)}
 .hero-copy:before{width:4px}
 .hero-emblem{width:clamp(42px,13vw,70px);height:clamp(42px,13vw,70px);margin-bottom:6px}
 .hero-copy h1{font-size:clamp(14px,4vw,25px);letter-spacing:0;line-height:1.1;margin-bottom:4px}
@@ -458,16 +218,16 @@ backdrop-filter:blur(1px)
 .hero-tagline{font-size:clamp(6px,1.8vw,10px);letter-spacing:.2px;margin-top:7px;line-height:1.3}
 .hero-motto{font-size:clamp(7px,2vw,11px);line-height:1.3}
 .hero-actions{display:none}
-
 .trust-strip{padding:12px 0}
 .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .trust-item{min-height:110px;padding:10px 4px;gap:6px;border-radius:8px}
-.trust-icon{width:28px;height:28px}
-.trust-icon svg{width:25px;height:25px}
+.trust-icon{width:28px;height:28px}.trust-icon svg{width:25px;height:25px}
 .trust-item strong{font-size:clamp(8px,2.5vw,12px);line-height:1.3}
 .service-description{font-size:clamp(7px,2vw,10px);line-height:1.3}
 .service-arrow{display:none}
-
+.seo-introduction{padding:35px 0}
+.seo-introduction p,.seo-introduction li{font-size:14px;line-height:1.8}
+.seo-introduction h3{font-size:20px}
 .assistant-section{padding:14px 0 18px}
 .assistant-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:7px;min-height:0;align-items:center}
 .amira-widget{width:100%;min-width:0;justify-content:center}
@@ -478,43 +238,24 @@ backdrop-filter:blur(1px)
 .assistant-action{min-height:53px;padding:8px 9px;gap:5px;border-radius:12px;font-size:clamp(12px,3.5vw,17px);line-height:1.3}
 .action-icon{font-size:clamp(21px,6vw,27px)}
 .action-arrow{font-size:19px}
-
-/* CHAT ON PHONE */
-.amira-chat{
-right:9px;
-bottom:9px;
-width:min(370px,calc(100vw - 18px));
-height:min(620px,calc(100dvh - 18px));
-max-height:calc(100dvh - 18px);
-min-height:0;
-border-radius:16px
-}
-
+.amira-chat{right:9px;bottom:9px;width:min(370px,calc(100vw - 18px));height:min(620px,calc(100dvh - 18px));max-height:calc(100dvh - 18px);min-height:0;border-radius:16px}
 .amira-chat-header{min-height:60px;padding:9px 10px}
-.amira-chat-title strong{font-size:15px}
-.amira-chat-title span{font-size:11px}
+.amira-chat-title strong{font-size:15px}.amira-chat-title span{font-size:11px}
 .amira-voice-toggle,.amira-close{width:34px;height:34px}
-.amira-language{padding:7px}
-.amira-language button{padding:8px 4px;font-size:12px}
-.amira-chat-body{padding:10px}
-.amira-choice{font-size:12px;padding:9px 11px}
+.amira-language{padding:7px}.amira-language button{padding:8px 4px;font-size:12px}
+.amira-chat-body{padding:10px}.amira-choice{font-size:12px;padding:9px 11px}
 .amira-input-area{min-height:57px;padding:7px}
 .amira-input{font-size:14px;padding:10px}
 .amira-action{width:36px;height:36px;flex-basis:36px}
 .copyright{font-size:11px;padding:16px 8px}
 }
-
-/* SMALL PHONE */
 @media(max-width:360px){
-.brand-name{font-size:11px}
-.brand-sub{font-size:6px}
-.hero-copy{padding-inline:5px}
-.hero-copy h1{font-size:13px}
+.brand-name{font-size:11px}.brand-sub{font-size:6px}
+.hero-copy{padding-inline:5px}.hero-copy h1{font-size:13px}
 .hero-details{font-size:8px}
 .assistant-layout{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:5px}
 .assistant-action{min-height:49px;padding:6px 5px;font-size:11px}
-.action-icon{font-size:19px}
-.action-arrow{font-size:17px}
+.action-icon{font-size:19px}.action-arrow{font-size:17px}
 .amira-qr{width:62px;bottom:8%}
 .appointment-box{padding:29px 17px 22px}
 .appointment-title{font-size:21px}
@@ -524,113 +265,128 @@ border-radius:16px
 </head>
 
 <body>
-
 <header class="site-header">
-<div class="container nav-wrap">
-
-<a class="brand" href="#accueil">
-<img src="belkssir_consulting_logo.png" alt="Belkssir Consulting" class="brand-mark">
-<span class="brand-name">AMIRA BELKSSIR
-<span class="brand-sub">CONSEILLÈRE FISCALE</span>
-</span>
-</a>
-
-<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">☰</button>
-
-<nav class="nav-links" id="main-nav">
-<a class="active" href="#accueil">Accueil</a>
-<a href="a-propos.html">À propos</a>
-<a href="#services">Nos Services</a>
-<a href="mes-videos.html">Mes vidéos</a>
-<a href="mes-articles.html">Mes Articles</a>
-<a href="rendez-vous.html" onclick="openAppointment(event)">Réserver un Rendez-vous</a>
-<a href="tel:+21650073838">Contact</a>
-<a href="admin.html">Espace Administrateur</a>
-</nav>
-
-<a class="nav-cta" href="tel:+21650073838">☎ Nous Contacter</a>
-</div>
+  <div class="container nav-wrap">
+    <a class="brand" href="#accueil">
+      <img src="belkssir_consulting_logo.png" alt="Belkssir Consulting" class="brand-mark">
+      <span class="brand-name">AMIRA BELKSSIR
+        <span class="brand-sub">CONSEILLÈRE FISCALE</span>
+      </span>
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="nav-links" id="main-nav">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="#services">Nos Services</a>
+      <a href="mes-videos.html">Mes vidéos</a>
+      <a href="mes-articles.html">Mes Articles</a>
+      <a href="rendez-vous.html" onclick="openAppointment(event)">Réserver un Rendez-vous</a>
+      <a href="tel:+21650073838">Contact</a>
+      <a href="admin.html">Espace Administrateur</a>
+    </nav>
+    <a class="nav-cta" href="tel:+21650073838">☎ Nous Contacter</a>
+  </div>
 </header>
 
 <main>
-
 <section class="hero" id="accueil">
-<div class="hero-copy">
-<img src="belkssir_consulting_logo.png" alt="Belkssir Consulting" class="hero-emblem">
-<h1>AMIRA BELKSSIR</h1>
-<div class="hero-subtitle">CONSEILLÈRE FISCALE</div>
-<div class="hero-rule"></div>
-
-<div class="hero-details">
-<p><span class="contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><a href="mailto:mirabelkssir@gmail.com">mirabelkssir@gmail.com</a></p>
-<p><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.8a15 15 0 0 0 5.7 5.7L16 13l5 2v4c0 1.1-.9 2-2 2C10.7 21 3 13.3 3 5c0-1.1.9-2 2-2Z"/></svg></span><a href="tel:+21650073838">50 073 838</a></p>
-<p><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><a href="https://www.google.com/maps/search/?api=1&query=Lac+1+Tunis" target="_blank" rel="noopener">Tunis</a></p>
-</div>
-
-<div class="hero-tagline">EXPERTISE · STRATÉGIE · PERFORMANCE</div>
-<div class="hero-motto">Votre confiance, notre engagement.</div>
-</div>
-
-<div class="hero-photo">
-<img src="hero-office-new.jpg" alt="Amira Belkssir Conseillère Fiscale">
-<div class="hero-actions">
-<a href="mes-articles.html" class="quick-link"><span class="quick-icon">▤</span><span>Mes Articles</span><span class="quick-arrow">›</span></a>
-<a href="rendez-vous.html" class="quick-link" onclick="openAppointment(event)"><span class="quick-icon">▦</span><span>Réserver un Rendez-vous</span><span class="quick-arrow">›</span></a>
-</div>
-</div>
+  <div class="hero-copy">
+    <img src="belkssir_consulting_logo.png" alt="Belkssir Consulting" class="hero-emblem">
+    <h1>AMIRA BELKSSIR</h1>
+    <div class="hero-subtitle">CONSEILLÈRE FISCALE</div>
+    <div class="hero-rule"></div>
+    <div class="hero-details">
+      <p><span class="contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><a href="mailto:mirabelkssir@gmail.com">mirabelkssir@gmail.com</a></p>
+      <p><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.8a15 15 0 0 0 5.7 5.7L16 13l5 2v4c0 1.1-.9 2-2 2C10.7 21 3 13.3 3 5c0-1.1.9-2 2-2Z"/></svg></span><a href="tel:+21650073838">50 073 838</a></p>
+      <p><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><a href="https://www.google.com/maps/search/?api=1&amp;query=Lac+1+Tunis" target="_blank" rel="noopener">Tunis</a></p>
+    </div>
+    <div class="hero-tagline">EXPERTISE · STRATÉGIE · PERFORMANCE</div>
+    <div class="hero-motto">Votre confiance, notre engagement.</div>
+  </div>
+  <div class="hero-photo">
+    <img src="hero-office-new.jpg" alt="Amira Belkssir, conseillère fiscale">
+    <div class="hero-actions">
+      <a href="mes-articles.html" class="quick-link"><span class="quick-icon">▤</span><span>Mes Articles</span><span class="quick-arrow">›</span></a>
+      <a href="rendez-vous.html" class="quick-link" onclick="openAppointment(event)"><span class="quick-icon">▦</span><span>Réserver un Rendez-vous</span><span class="quick-arrow">›</span></a>
+    </div>
+  </div>
 </section>
 
 <div class="trust-strip" id="services">
-<div class="container trust-grid">
-
-<a class="trust-item" href="droit-fiscal.html">
-<span class="trust-icon"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M11 4h9v9M4 14v6h6"/></svg></span>
-<span><strong>DROIT FISCAL</strong><span class="service-description">Conseil & Optimisation</span></span>
-<span class="service-arrow">Découvrir →</span>
-</a>
-
-<a class="trust-item" href="droit-investissement.html">
-<span class="trust-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></span>
-<span><strong>DROIT D’INVESTISSEMENT</strong><span class="service-description">Accompagnement & Structuration</span></span>
-<span class="service-arrow">Découvrir →</span>
-</a>
-
-<a class="trust-item" href="contentieux-fiscal.html">
-<span class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 6h14M5 6l-3 7h6L5 6ZM19 6l-3 7h6l-3-7ZM8 21h8M9 17h6"/></svg></span>
-<span><strong>CONTENTIEUX FISCAL</strong><span class="service-description">Défense & Représentation</span></span>
-<span class="service-arrow">Découvrir →</span>
-</a>
-
-<a class="trust-item" href="creation-entreprise.html">
-<span class="trust-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 11v6M9 14h6"/></svg></span>
-<span><strong>CRÉATION D’ENTREPRISE</strong><span class="service-description">Accompagnement & Constitution</span></span>
-<span class="service-arrow">Découvrir →</span>
-</a>
-
+  <div class="container trust-grid">
+    <a class="trust-item" href="droit-fiscal.html">
+      <span class="trust-icon"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M11 4h9v9M4 14v6h6"/></svg></span>
+      <span><strong>DROIT FISCAL</strong><span class="service-description">Conseil &amp; Optimisation</span></span>
+      <span class="service-arrow">Découvrir →</span>
+    </a>
+    <a class="trust-item" href="droit-investissement.html">
+      <span class="trust-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></span>
+      <span><strong>DROIT D’INVESTISSEMENT</strong><span class="service-description">Accompagnement &amp; Structuration</span></span>
+      <span class="service-arrow">Découvrir →</span>
+    </a>
+    <a class="trust-item" href="contentieux-fiscal.html">
+      <span class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 6h14M5 6l-3 7h6L5 6ZM19 6l-3 7h6l-3-7ZM8 21h8M9 17h6"/></svg></span>
+      <span><strong>CONTENTIEUX FISCAL</strong><span class="service-description">Défense &amp; Représentation</span></span>
+      <span class="service-arrow">Découvrir →</span>
+    </a>
+    <a class="trust-item" href="creation-entreprise.html">
+      <span class="trust-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 11v6M9 14h6"/></svg></span>
+      <span><strong>CRÉATION D’ENTREPRISE</strong><span class="service-description">Accompagnement &amp; Constitution</span></span>
+      <span class="service-arrow">Découvrir →</span>
+    </a>
+  </div>
 </div>
-</div>
+
+<!-- CONTENU SEO VISIBLE : présentation et services en Tunisie -->
+<section class="seo-introduction" id="expertise">
+  <div class="container">
+    <h2>Amira Belkssir – Votre conseillère fiscale en Tunisie</h2>
+    <p>
+      Amira Belkssir vous accompagne dans vos démarches fiscales
+      et vos projets professionnels en Tunisie. Son expertise
+      couvre le droit fiscal, l'optimisation fiscale, le droit
+      de l'investissement et le contentieux fiscal.
+    </p>
+    <p>
+      Que vous soyez un particulier, un entrepreneur ou une
+      entreprise, découvrez un accompagnement adapté à vos besoins
+      en matière de fiscalité, de conformité et de gestion des
+      obligations fiscales.
+    </p>
+    <h3>Nos domaines d'expertise</h3>
+    <ul>
+      <li><a href="droit-fiscal.html">Droit fiscal :</a> conseil et optimisation fiscale.</li>
+      <li><a href="droit-investissement.html">Droit de l'investissement :</a> accompagnement et structuration des projets.</li>
+      <li><a href="contentieux-fiscal.html">Contentieux fiscal :</a> assistance dans les litiges fiscaux.</li>
+      <li><a href="creation-entreprise.html">Création d'entreprise :</a> accompagnement et constitution des entreprises.</li>
+    </ul>
+    <p>
+      Pour toute demande d'information ou de rendez-vous,
+      contactez Amira Belkssir au
+      <a href="tel:+21650073838">50 073 838</a>
+      ou par email :
+      <a href="mailto:mirabelkssir@gmail.com">mirabelkssir@gmail.com</a>.
+    </p>
+  </div>
+</section>
 
 <section class="assistant-section">
-<div class="container assistant-layout">
-
-<div class="amira-widget" id="amiraWidget">
-<img src="amira_assistant_transparent.png" alt="Amira, votre assistante virtuelle" class="amira-design" id="amiraDesign">
-
-<div class="amira-qr">
-<a href="https://amira-belkssir.github.io/amira-belkssir-site/" target="_blank" rel="noopener noreferrer">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data=https%3A%2F%2Famira-belkssir.github.io%2Famira-belkssir-site%2F" alt="QR Code pour visiter le site">
-</a>
-<p>Scanner pour visiter notre site</p>
-</div>
-</div>
-
-<div class="assistant-actions">
-<a href="mes-videos.html" class="assistant-action"><span class="action-icon">▣</span><span>Mes vidéos</span><span class="action-arrow">›</span></a>
-<a href="mes-articles.html" class="assistant-action"><span class="action-icon">▤</span><span>Mes Articles</span><span class="action-arrow">›</span></a>
-<a href="rendez-vous.html" class="assistant-action" onclick="openAppointment(event)"><span class="action-icon">▦</span><span>Réserver un Rendez-vous</span><span class="action-arrow">›</span></a>
-</div>
-
-</div>
+  <div class="container assistant-layout">
+    <div class="amira-widget" id="amiraWidget">
+      <img src="amira_assistant_transparent.png" alt="Amira, votre assistante virtuelle" class="amira-design" id="amiraDesign">
+      <div class="amira-qr">
+        <a href="https://amira-belkssir.github.io/amira-belkssir-site/" target="_blank" rel="noopener noreferrer">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;margin=8&amp;data=https%3A%2F%2Famira-belkssir.github.io%2Famira-belkssir-site%2F" alt="QR Code pour visiter le site">
+        </a>
+        <p>Scanner pour visiter notre site</p>
+      </div>
+    </div>
+    <div class="assistant-actions">
+      <a href="mes-videos.html" class="assistant-action"><span class="action-icon">▣</span><span>Mes vidéos</span><span class="action-arrow">›</span></a>
+      <a href="mes-articles.html" class="assistant-action"><span class="action-icon">▤</span><span>Mes Articles</span><span class="action-arrow">›</span></a>
+      <a href="rendez-vous.html" class="assistant-action" onclick="openAppointment(event)"><span class="action-icon">▦</span><span>Réserver un Rendez-vous</span><span class="action-arrow">›</span></a>
+    </div>
+  </div>
 </section>
 </main>
 
@@ -638,511 +394,259 @@ border-radius:16px
 
 <!-- APPOINTMENT MODAL -->
 <div class="appointment-modal" id="appointmentModal" aria-hidden="true">
-<div class="appointment-box" role="dialog" aria-modal="true" aria-labelledby="appointmentTitle">
-<button class="appointment-close" type="button" onclick="closeAppointment()" aria-label="Fermer">×</button>
-<h2 class="appointment-title" id="appointmentTitle">Réserver un Rendez-vous</h2>
-<p class="appointment-subtitle">Choisissez votre moyen de contact</p>
-<a href="tel:+21650073838" class="appointment-option appointment-phone">☎　Appeler par téléphone</a>
-<a href="https://wa.me/21650073838" target="_blank" rel="noopener" class="appointment-option appointment-whatsapp">◉　Contacter via WhatsApp</a>
-<div class="appointment-footer">Amira Belkssir · Conseillère Fiscale</div>
-</div>
+  <div class="appointment-box" role="dialog" aria-modal="true" aria-labelledby="appointmentTitle">
+    <button class="appointment-close" type="button" onclick="closeAppointment()" aria-label="Fermer">×</button>
+    <h2 class="appointment-title" id="appointmentTitle">Réserver un Rendez-vous</h2>
+    <p class="appointment-subtitle">Choisissez votre moyen de contact</p>
+    <a href="tel:+21650073838" class="appointment-option appointment-phone">☎　Appeler par téléphone</a>
+    <a href="https://wa.me/21650073838" target="_blank" rel="noopener" class="appointment-option appointment-whatsapp">◉　Contacter via WhatsApp</a>
+    <div class="appointment-footer">Amira Belkssir · Conseillère Fiscale</div>
+  </div>
 </div>
 
 <!-- AMIRA CHAT -->
 <div class="amira-chat" id="amiraChat" role="dialog" aria-label="Assistante virtuelle Amira" aria-hidden="true">
+  <div class="amira-chat-header">
+    <div class="amira-chat-title">
+      <strong>Amira | Assistante virtuelle</strong>
+      <span><i class="amira-online"></i>À votre écoute</span>
+    </div>
+    <div class="amira-header-buttons">
+      <button type="button" class="amira-voice-toggle" id="amiraVoiceToggle" aria-label="Désactiver la lecture vocale" title="Activer ou désactiver la voix">🔊</button>
+      <button class="amira-close" id="amiraClose" aria-label="Fermer">×</button>
+    </div>
+  </div>
+  <div class="amira-language">
+    <button type="button" class="selected" data-lang="fr">🇫🇷 Français</button>
+    <button type="button" data-lang="ar">🇹🇳 العربية</button>
+  </div>
+  <div class="amira-chat-body" id="amiraChatBody">
+    <div class="amira-messages" id="amiraMessages">
+      <div class="amira-bubble" id="welcomeMessage">Bonjour et bienvenue !
 
-<div class="amira-chat-header">
-<div class="amira-chat-title">
-<strong>Amira | Assistante virtuelle</strong>
-<span><i class="amira-online"></i>À votre écoute</span>
-</div>
-
-<div class="amira-header-buttons">
-<button type="button" class="amira-voice-toggle" id="amiraVoiceToggle" aria-label="Désactiver la lecture vocale" title="Activer ou désactiver la voix">🔊</button>
-<button class="amira-close" id="amiraClose" aria-label="Fermer">×</button>
-</div>
-</div>
-
-<div class="amira-language">
-<button type="button" class="selected" data-lang="fr">🇫🇷 Français</button>
-<button type="button" data-lang="ar">🇹🇳 العربية</button>
-</div>
-
-<div class="amira-chat-body" id="amiraChatBody">
-
-<div class="amira-messages" id="amiraMessages">
-<div class="amira-bubble" id="welcomeMessage">
-Bonjour et bienvenue !
-
-Je suis l'assistante IA d'Amira. Besoin d'une information ? Je suis là pour vous aider.
-</div>
-</div>
-
-<div class="amira-choices" id="amiraChoices">
-
-<button class="amira-choice" data-question="fiscal">
-<span>Le droit fiscal</span>
-<span class="ar">القانون الجبائي</span>
-</button>
-
-<button class="amira-choice" data-question="investissement">
-<span>Le droit d’investissement</span>
-<span class="ar">قانون الاستثمار</span>
-</button>
-
-<button class="amira-choice" data-question="contentieux">
-<span>Le contentieux fiscal</span>
-<span class="ar">النزاعات الجبائية</span>
-</button>
-
-<button class="amira-choice" data-question="contact">
-<span>Prendre contact</span>
-<span class="ar">التواصل مع أميرة</span>
-</button>
-
-</div>
-
-<div class="amira-note" id="amiraNote">Vous pouvez écrire votre message ici.</div>
-</div>
-
-<form class="amira-input-area" id="amiraForm">
-<button type="button" class="amira-action" id="amiraMic" title="Parler">🎙</button>
-<input class="amira-input" id="amiraInput" type="text" placeholder="Écrivez votre message..." autocomplete="off">
-<button type="submit" class="amira-action send" aria-label="Envoyer">➤</button>
-</form>
-
+Je suis l'assistante IA d'Amira. Besoin d'une information ? Je suis là pour vous aider.</div>
+    </div>
+    <div class="amira-choices" id="amiraChoices">
+      <button class="amira-choice" data-question="fiscal"><span>Le droit fiscal</span><span class="ar">القانون الجبائي</span></button>
+      <button class="amira-choice" data-question="investissement"><span>Le droit d’investissement</span><span class="ar">قانون الاستثمار</span></button>
+      <button class="amira-choice" data-question="contentieux"><span>Le contentieux fiscal</span><span class="ar">النزاعات الجبائية</span></button>
+      <button class="amira-choice" data-question="contact"><span>Prendre contact</span><span class="ar">التواصل مع أميرة</span></button>
+    </div>
+    <div class="amira-note" id="amiraNote">Vous pouvez écrire votre message ici.</div>
+  </div>
+  <form class="amira-input-area" id="amiraForm">
+    <button type="button" class="amira-action" id="amiraMic" title="Parler">🎙</button>
+    <input class="amira-input" id="amiraInput" type="text" placeholder="Écrivez votre message..." autocomplete="off">
+    <button type="submit" class="amira-action send" aria-label="Envoyer">➤</button>
+  </form>
 </div>
 
 <script>
 (() => {
-
-const chat=document.getElementById('amiraChat');
-const image=document.getElementById('amiraDesign');
-const body=document.getElementById('amiraChatBody');
-const messages=document.getElementById('amiraMessages');
-const input=document.getElementById('amiraInput');
-const form=document.getElementById('amiraForm');
-const choices=document.getElementById('amiraChoices');
-const mic=document.getElementById('amiraMic');
-const voiceToggle=document.getElementById('amiraVoiceToggle');
-
-let lang='fr';
-let voiceEnabled=true;
-let welcomeSpoken=false;
-
-const synth=window.speechSynthesis;
-
-/* ===================================
-   VOICE SYSTEM - SOFTER VOICE
-=================================== */
-
-const femaleHints=[
-'amelie','amélie','julie','audrey','marie',
-'denise','samantha','sophie','celine','céline',
-'helen','helena','lea','léa','camille',
-'female','woman','femme'
-];
-
-function getVoices(){
-return synth ? synth.getVoices() : [];
-}
-
-function chooseVoice(language){
-
-const voices=getVoices();
-if(!voices.length)return null;
-
-const prefix=language==='ar'?'ar':'fr';
-
-const matching=voices.filter(v=>
-v.lang && v.lang.toLowerCase().startsWith(prefix)
-);
-
-if(!matching.length)return null;
-
-/* اختيار صوت فرنسي من فرنسا */
-if(language==='fr'){
-
-const frenchFrance=matching.filter(v=>
-v.lang.toLowerCase()==='fr-fr'
-);
-
-const pool=frenchFrance.length?frenchFrance:matching;
-
-/* البحث عن صوت نسائي */
-const female=pool.find(v=>
-femaleHints.some(h=>
-v.name.toLowerCase().includes(h)
-)
-);
-
-if(female)return female;
-
-/* اختيار صوت فرنسي */
-return pool[0];
-}
-
-/* الصوت العربي */
-return matching[0];
-}
-
-function speakBot(text){
-
-if(!synth || !voiceEnabled || !text)return;
-
-synth.cancel();
-
-const cleanText=String(text)
-.replace(/<br\s*\/?>/gi,' ')
-.replace(/\s+/g,' ')
-.trim();
-
-if(!cleanText)return;
-
-const utterance=new SpeechSynthesisUtterance(cleanText);
-
-/* صوت أكثر نعومة وهدوءًا */
-utterance.lang=lang==='ar'?'ar-TN':'fr-FR';
-utterance.rate=0.89;
-utterance.pitch=0.96;
-utterance.volume=1;
-
-const voice=chooseVoice(lang);
-
-if(voice){
-utterance.voice=voice;
-}
-
-/* الحفاظ على الفرنسية */
-if(lang==='fr'){
-utterance.lang='fr-FR';
-}
-
-synth.speak(utterance);
-}
-
-/* تحميل الأصوات */
-if(synth){
-synth.onvoiceschanged=()=>{
-getVoices();
-};
-}
-
-/* زر كتم الصوت */
-voiceToggle.addEventListener('click',()=>{
-
-voiceEnabled=!voiceEnabled;
-
-voiceToggle.textContent=voiceEnabled?'🔊':'🔇';
-voiceToggle.classList.toggle('muted',!voiceEnabled);
-
-voiceToggle.setAttribute(
-'aria-label',
-voiceEnabled?'Désactiver la lecture vocale':'Activer la lecture vocale'
-);
-
-voiceToggle.title=voiceEnabled?'Désactiver la voix':'Activer la voix';
-
-if(!voiceEnabled && synth){
-synth.cancel();
-}
-
-});
-
-/* ===================================
-   CHAT OPEN / CLOSE
-=================================== */
-
-function openChat(){
-
-chat.classList.add('open');
-chat.setAttribute('aria-hidden','false');
-
-body.scrollTop=body.scrollHeight;
-
-setTimeout(()=>input.focus(),150);
-
-if(!welcomeSpoken && voiceEnabled){
-welcomeSpoken=true;
-const welcome=document.getElementById('welcomeMessage');
-if(welcome){
-speakBot(welcome.innerText);
-}
-}
-}
-
-function closeChat(){
-
-chat.classList.remove('open');
-chat.setAttribute('aria-hidden','true');
-
-if(synth){
-synth.cancel();
-}
-}
-
-image.addEventListener('click',openChat);
-document.getElementById('amiraClose').addEventListener('click',closeChat);
-
-/* ===================================
-   MESSAGES
-=================================== */
-
-function scrollChatToBottom(){
-
-requestAnimationFrame(()=>{
-body.scrollTop=body.scrollHeight;
-});
-}
-
-function addMessage(text,type='bot'){
-
-const b=document.createElement('div');
-
-b.className=type==='user'
-?'amira-user-bubble'
-:'amira-bubble';
-
-b.textContent=text;
-
-messages.appendChild(b);
-
-scrollChatToBottom();
-
-if(type==='bot'){
-speakBot(text);
-}
-}
-
-/* ===================================
-   PREDEFINED ANSWERS
-=================================== */
-
-const replies={
-fr:{
-fiscal:"Le droit fiscal concerne vos obligations, vos déclarations, l’optimisation fiscale et l’accompagnement adapté à votre situation. Amira Belkssir vous accompagne pour mieux comprendre et gérer vos obligations.",
-investissement:"Le droit d’investissement vous accompagne dans la structuration de vos projets, le choix des cadres juridiques et fiscaux ainsi que les démarches liées à votre investissement.",
-contentieux:"Le contentieux fiscal concerne les litiges avec l’administration fiscale, les contrôles, les réclamations et les procédures de défense de vos droits.",
-contact:"Pour contacter Amira Belkssir ou prendre rendez-vous, appelez le 50 073 838 ou contactez-la via WhatsApp."
-},
-ar:{
-fiscal:"القانون الجبائي يشمل الالتزامات والتصاريح والأداءات والحلول القانونية لتحسين وضعيتك الجبائية. يمكن لأميرة بلقسر مرافقتك وتقديم الاستشارة المناسبة.",
-investissement:"قانون الاستثمار يساعدك في تنظيم مشروعك واختيار الإطار القانوني والجبائي المناسب ومرافقتك في الإجراءات المتعلقة باستثمارك.",
-contentieux:"النزاعات الجبائية تشمل الخلافات مع الإدارة الجبائية والمراجعات والاعتراضات والإجراءات القانونية للدفاع عن حقوقك.",
-contact:"يمكنك التواصل مع أميرة بلقسر عبر الهاتف 50 073 838 أو عبر واتساب، كما يمكنك طلب موعد للاستشارة."
-}
-};
-
-/* ===================================
-   QUICK CHOICES
-=================================== */
-
-choices.addEventListener('click',e=>{
-
-const btn=e.target.closest('.amira-choice');
-if(!btn)return;
-
-const key=btn.dataset.question;
-
-addMessage(btn.querySelector('span').textContent,'user');
-
-setTimeout(()=>{
-addMessage(replies[lang][key]);
-},250);
-
-});
-
-/* ===================================
-   USER MESSAGE
-=================================== */
-
-form.addEventListener('submit',e=>{
-
-e.preventDefault();
-
-const txt=input.value.trim();
-if(!txt)return;
-
-addMessage(txt,'user');
-input.value='';
-
-setTimeout(()=>{
-
-const t=txt.toLowerCase();
-let key;
-
-if(/استثمار|investissement|investment|projet/.test(t))
-key='investissement';
-
-else if(/نزاع|contentieux|litige|contrôle fiscal/.test(t))
-key='contentieux';
-
-else if(/اتصال|موعد|contact|rendez-vous|téléphone|whatsapp/.test(t))
-key='contact';
-
-else if(/جبائي|ضريبة|fiscal|impôt|taxe/.test(t))
-key='fiscal';
-
-if(key){
-addMessage(replies[lang][key]);
-}else{
-
-addMessage(
-lang==='ar'
-?'شكراً على رسالتك. أستطيع تقديم معلومات عامة حول الخدمات الجبائية والاستثمار والنزاعات الجبائية. للاستشارة حسب وضعيتك، يرجى التواصل مباشرة مع أميرة.'
-:'Merci pour votre message. Je peux vous renseigner sur les services fiscaux, l’investissement et le contentieux fiscal. Pour une analyse personnalisée, contactez directement Amira.'
-);
-
-}
-
-},400);
-
-});
-
-/* ===================================
-   LANGUAGE SWITCH
-=================================== */
-
-document.querySelectorAll('.amira-language button').forEach(btn=>
-btn.addEventListener('click',()=>{
-
-lang=btn.dataset.lang;
-
-document.querySelectorAll('.amira-language button').forEach(b=>
-b.classList.remove('selected')
-);
-
-btn.classList.add('selected');
-
-input.placeholder=lang==='ar'
-?'اكتب رسالتك...'
-:'Écrivez votre message...';
-
-input.dir=lang==='ar'?'rtl':'ltr';
-
-document.getElementById('amiraNote').textContent=
-lang==='ar'
-?'يمكنك كتابة رسالتك هنا.'
-:'Vous pouvez écrire votre message ici.';
-
-addMessage(
-lang==='ar'
-?'مرحباً بك! أنا المساعدة الافتراضية لأميرة. كيف يمكنني مساعدتك؟'
-:'Bonjour ! Je suis l’assistante virtuelle d’Amira. Comment puis-je vous aider ?'
-);
-
-})
-);
-
-/* ===================================
-   MICROPHONE
-=================================== */
-
-const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-
-if(SR){
-
-const recognition=new SR();
-recognition.continuous=false;
-recognition.interimResults=false;
-
-mic.addEventListener('click',()=>{
-
-recognition.lang=lang==='ar'?'ar-TN':'fr-FR';
-
-try{
-recognition.start();
-mic.classList.add('listening');
-}catch(e){}
-
-});
-
-recognition.onresult=e=>{
-input.value=e.results[0][0].transcript;
-};
-
-recognition.onend=()=>{
-mic.classList.remove('listening');
-};
-
-recognition.onerror=()=>{
-mic.classList.remove('listening');
-};
-
-}else{
-
-mic.addEventListener('click',()=>{
-
-alert(
-lang==='ar'
-?'التحدث بالصوت غير مدعوم في هذا المتصفح.'
-:'La reconnaissance vocale n’est pas prise en charge par ce navigateur.'
-);
-
-});
-
-}
-
-/* ===================================
-   MOBILE NAV
-=================================== */
-
-const toggle=document.querySelector('.menu-toggle');
-const nav=document.getElementById('main-nav');
-
-toggle.addEventListener('click',()=>{
-const opened=nav.classList.toggle('open');
-toggle.setAttribute('aria-expanded',opened);
-});
-
-nav.querySelectorAll('a').forEach(a=>
-a.addEventListener('click',()=>{
-nav.classList.remove('open');
-toggle.setAttribute('aria-expanded','false');
-})
-);
-
-/* ===================================
-   APPOINTMENT POPUP
-=================================== */
-
-window.openAppointment=function(e){
-
-if(e)e.preventDefault();
-
-const m=document.getElementById('appointmentModal');
-
-m.classList.add('active');
-m.setAttribute('aria-hidden','false');
-
-};
-
-window.closeAppointment=function(){
-
-const m=document.getElementById('appointmentModal');
-
-m.classList.remove('active');
-m.setAttribute('aria-hidden','true');
-
-};
-
-document.getElementById('appointmentModal').addEventListener('click',e=>{
-if(e.target===e.currentTarget)
-closeAppointment();
-});
-
-/* ESC */
-document.addEventListener('keydown',e=>{
-
-if(e.key==='Escape'){
-closeAppointment();
-closeChat();
-}
-
-});
-
+  const chat=document.getElementById('amiraChat');
+  const image=document.getElementById('amiraDesign');
+  const body=document.getElementById('amiraChatBody');
+  const messages=document.getElementById('amiraMessages');
+  const input=document.getElementById('amiraInput');
+  const form=document.getElementById('amiraForm');
+  const choices=document.getElementById('amiraChoices');
+  const mic=document.getElementById('amiraMic');
+  const voiceToggle=document.getElementById('amiraVoiceToggle');
+
+  let lang='fr';
+  let voiceEnabled=true;
+  let welcomeSpoken=false;
+  const synth=window.speechSynthesis;
+
+  const femaleHints=['amelie','amélie','julie','audrey','marie','denise','samantha','sophie','celine','céline','helen','helena','lea','léa','camille','female','woman','femme'];
+
+  function getVoices(){return synth?synth.getVoices():[];}
+
+  function chooseVoice(language){
+    const voices=getVoices();
+    if(!voices.length)return null;
+    const prefix=language==='ar'?'ar':'fr';
+    const matching=voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(prefix));
+    if(!matching.length)return null;
+    if(language==='fr'){
+      const frenchFrance=matching.filter(v=>v.lang.toLowerCase()==='fr-fr');
+      const pool=frenchFrance.length?frenchFrance:matching;
+      const female=pool.find(v=>femaleHints.some(h=>v.name.toLowerCase().includes(h)));
+      if(female)return female;
+      return pool[0];
+    }
+    return matching[0];
+  }
+
+  function speakBot(text){
+    if(!synth||!voiceEnabled||!text)return;
+    synth.cancel();
+    const cleanText=String(text).replace(/<br\s*\/?>/gi,' ').replace(/\s+/g,' ').trim();
+    if(!cleanText)return;
+    const utterance=new SpeechSynthesisUtterance(cleanText);
+    utterance.lang=lang==='ar'?'ar-TN':'fr-FR';
+    utterance.rate=0.89;
+    utterance.pitch=0.96;
+    utterance.volume=1;
+    const voice=chooseVoice(lang);
+    if(voice)utterance.voice=voice;
+    if(lang==='fr')utterance.lang='fr-FR';
+    synth.speak(utterance);
+  }
+
+  if(synth)synth.onvoiceschanged=()=>{getVoices();};
+
+  voiceToggle.addEventListener('click',()=>{
+    voiceEnabled=!voiceEnabled;
+    voiceToggle.textContent=voiceEnabled?'🔊':'🔇';
+    voiceToggle.classList.toggle('muted',!voiceEnabled);
+    voiceToggle.setAttribute('aria-label',voiceEnabled?'Désactiver la lecture vocale':'Activer la lecture vocale');
+    voiceToggle.title=voiceEnabled?'Désactiver la voix':'Activer la voix';
+    if(!voiceEnabled&&synth)synth.cancel();
+  });
+
+  function openChat(){
+    chat.classList.add('open');
+    chat.setAttribute('aria-hidden','false');
+    body.scrollTop=body.scrollHeight;
+    setTimeout(()=>input.focus(),150);
+    if(!welcomeSpoken&&voiceEnabled){
+      welcomeSpoken=true;
+      const welcome=document.getElementById('welcomeMessage');
+      if(welcome)speakBot(welcome.innerText);
+    }
+  }
+
+  function closeChat(){
+    chat.classList.remove('open');
+    chat.setAttribute('aria-hidden','true');
+    if(synth)synth.cancel();
+  }
+
+  image.addEventListener('click',openChat);
+  document.getElementById('amiraClose').addEventListener('click',closeChat);
+
+  function scrollChatToBottom(){
+    requestAnimationFrame(()=>{body.scrollTop=body.scrollHeight;});
+  }
+
+  function addMessage(text,type='bot'){
+    const b=document.createElement('div');
+    b.className=type==='user'?'amira-user-bubble':'amira-bubble';
+    b.textContent=text;
+    messages.appendChild(b);
+    scrollChatToBottom();
+    if(type==='bot')speakBot(text);
+  }
+
+  const replies={
+    fr:{
+      fiscal:"Le droit fiscal concerne vos obligations, vos déclarations, l’optimisation fiscale et l’accompagnement adapté à votre situation. Amira Belkssir vous accompagne pour mieux comprendre et gérer vos obligations.",
+      investissement:"Le droit d’investissement vous accompagne dans la structuration de vos projets, le choix des cadres juridiques et fiscaux ainsi que les démarches liées à votre investissement.",
+      contentieux:"Le contentieux fiscal concerne les litiges avec l’administration fiscale, les contrôles, les réclamations et les procédures de défense de vos droits.",
+      contact:"Pour contacter Amira Belkssir ou prendre rendez-vous, appelez le 50 073 838 ou contactez-la via WhatsApp."
+    },
+    ar:{
+      fiscal:"القانون الجبائي يشمل الالتزامات والتصاريح والأداءات والحلول القانونية لتحسين وضعيتك الجبائية. يمكن لأميرة بلقسر مرافقتك وتقديم الاستشارة المناسبة.",
+      investissement:"قانون الاستثمار يساعدك في تنظيم مشروعك واختيار الإطار القانوني والجبائي المناسب ومرافقتك في الإجراءات المتعلقة باستثمارك.",
+      contentieux:"النزاعات الجبائية تشمل الخلافات مع الإدارة الجبائية والمراجعات والاعتراضات والإجراءات القانونية للدفاع عن حقوقك.",
+      contact:"يمكنك التواصل مع أميرة بلقسر عبر الهاتف 50 073 838 أو عبر واتساب، كما يمكنك طلب موعد للاستشارة."
+    }
+  };
+
+  choices.addEventListener('click',e=>{
+    const btn=e.target.closest('.amira-choice');
+    if(!btn)return;
+    const key=btn.dataset.question;
+    addMessage(btn.querySelector('span').textContent,'user');
+    setTimeout(()=>addMessage(replies[lang][key]),250);
+  });
+
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const txt=input.value.trim();
+    if(!txt)return;
+    addMessage(txt,'user');
+    input.value='';
+    setTimeout(()=>{
+      const t=txt.toLowerCase();
+      let key;
+      if(/استثمار|investissement|investment|projet/.test(t))key='investissement';
+      else if(/نزاع|contentieux|litige|contrôle fiscal/.test(t))key='contentieux';
+      else if(/اتصال|موعد|contact|rendez-vous|téléphone|whatsapp/.test(t))key='contact';
+      else if(/جبائي|ضريبة|fiscal|impôt|taxe/.test(t))key='fiscal';
+      if(key){
+        addMessage(replies[lang][key]);
+      }else{
+        addMessage(lang==='ar'
+          ?'شكراً على رسالتك. أستطيع تقديم معلومات عامة حول الخدمات الجبائية والاستثمار والنزاعات الجبائية. للاستشارة حسب وضعيتك، يرجى التواصل مباشرة مع أميرة.'
+          :'Merci pour votre message. Je peux vous renseigner sur les services fiscaux, l’investissement et le contentieux fiscal. Pour une analyse personnalisée, contactez directement Amira.');
+      }
+    },400);
+  });
+
+  document.querySelectorAll('.amira-language button').forEach(btn=>
+    btn.addEventListener('click',()=>{
+      lang=btn.dataset.lang;
+      document.querySelectorAll('.amira-language button').forEach(b=>b.classList.remove('selected'));
+      btn.classList.add('selected');
+      input.placeholder=lang==='ar'?'اكتب رسالتك...':'Écrivez votre message...';
+      input.dir=lang==='ar'?'rtl':'ltr';
+      document.getElementById('amiraNote').textContent=lang==='ar'?'يمكنك كتابة رسالتك هنا.':'Vous pouvez écrire votre message ici.';
+      addMessage(lang==='ar'?'مرحباً بك! أنا المساعدة الافتراضية لأميرة. كيف يمكنني مساعدتك؟':'Bonjour ! Je suis l’assistante virtuelle d’Amira. Comment puis-je vous aider ?');
+    })
+  );
+
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(SR){
+    const recognition=new SR();
+    recognition.continuous=false;
+    recognition.interimResults=false;
+    mic.addEventListener('click',()=>{
+      recognition.lang=lang==='ar'?'ar-TN':'fr-FR';
+      try{recognition.start();mic.classList.add('listening');}catch(e){}
+    });
+    recognition.onresult=e=>{input.value=e.results[0][0].transcript;};
+    recognition.onend=()=>{mic.classList.remove('listening');};
+    recognition.onerror=()=>{mic.classList.remove('listening');};
+  }else{
+    mic.addEventListener('click',()=>{
+      alert(lang==='ar'?'التحدث بالصوت غير مدعوم في هذا المتصفح.':'La reconnaissance vocale n’est pas prise en charge par ce navigateur.');
+    });
+  }
+
+  const toggle=document.querySelector('.menu-toggle');
+  const nav=document.getElementById('main-nav');
+  toggle.addEventListener('click',()=>{
+    const opened=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',opened);
+  });
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded','false');
+  }));
+
+  window.openAppointment=function(e){
+    if(e)e.preventDefault();
+    const modal=document.getElementById('appointmentModal');
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden','false');
+  };
+  window.closeAppointment=function(){
+    const modal=document.getElementById('appointmentModal');
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden','true');
+  };
+  document.getElementById('appointmentModal').addEventListener('click',e=>{
+    if(e.target===e.currentTarget)closeAppointment();
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){
+      closeAppointment();
+      closeChat();
+    }
+  });
 })();
 </script>
-
 </body>
 </html>
