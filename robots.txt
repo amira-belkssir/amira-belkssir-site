@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amira-belkssir.github.io/amira-belkssir-site/sitemap.xml
